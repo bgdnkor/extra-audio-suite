@@ -1,0 +1,34 @@
+{
+  "jobs": [
+    {
+      "id": "vo_intro",
+      "kind": "tts",
+      "text": "Welcome to the local audio suite. Every voice, music loop and sound effect here was generated offline on a plain CPU, with commercial-safe licenses."
+    },
+    {
+      "id": "music_loop",
+      "kind": "music",
+      "prompt": "upbeat synthwave 112 bpm in a minor, driving arpeggio and drums",
+      "duration_s": 20,
+      "seed": 7
+    },
+    {
+      "id": "sfx_coin",
+      "kind": "sfx",
+      "prompt": "bright coin pickup chime",
+      "seed": 1
+    },
+    {
+      "id": "sfx_whoosh",
+      "kind": "sfx",
+      "prompt": "fast whoosh passing by",
+      "seed": 2
+    },
+    {
+      "id": "sfx_explosion",
+      "kind": "sfx",
+      "prompt": "big explosion boom",
+      "seed": 3
+    }
+  ]
+}
